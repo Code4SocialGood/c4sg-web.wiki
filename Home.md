@@ -1,1 +1,1 @@
-Welcome to Code for Social Good wiki!
+Welcome to the c4sg-web wiki!
