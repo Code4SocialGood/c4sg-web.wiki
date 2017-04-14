@@ -1,1 +1,0 @@
-Welcome to the c4sg-web wiki!
